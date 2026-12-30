@@ -1,0 +1,31 @@
+This keeps compiled executables, local test inputs, and editor folders out of your commits:
+
+```gitignore
+# Compiled C++ binaries and object files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.pdb
+*.ilk
+solution
+main
+
+# Local competitive programming test files
+input.txt
+output.txt
+expected.txt
+*.in
+*.ans
+.cph/
+
+# Editors and build directories
+.vscode/
+.idea/
+build/
+cmake-build-*/
+
+# OS clutter
+.DS_Store
+Thumbs.db
